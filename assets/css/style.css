@@ -848,8 +848,8 @@
 .footerNavCol {
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  gap: 25px;
+  justify-content: flex-start;
+  gap: 30px;
   min-width: 160px;
 }
 
@@ -902,8 +902,8 @@
   display: flex;
   flex-direction: column;
   align-items: flex-end;
-  justify-content: space-between;
-  gap: 51px;
+  justify-content: flex-start;
+  gap: 44px;
 }
 
 .footerSocials {
