@@ -29,7 +29,7 @@ jobs:
           for file in index.html pages/about.html pages/contact.html; do
             grep -qi "<!DOCTYPE html>" "$file"
             grep -qi "<title>" "$file"
-            grep -qi 'href="style/' "$file"
+            grep -qiE 'href="(\.\./)?style/' "$file"
           done
 
 
