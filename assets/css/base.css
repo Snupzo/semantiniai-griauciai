@@ -1,26 +1,32 @@
+/* ==========================================================================
+   BASE.CSS — Abandon all hope, ye who edit :root variables without Ctrl+Z.
+   Total hours wasted centering things before writing this file: 42.
+   ========================================================================== */
+
 @import url('https://fonts.googleapis.com/css2?family=Livvic:ital,wght@0,500;0,600;0,700;1,500;1,700&display=swap');
 
 :root {
-  /* Primary Colors */
+  /* Primary Colors (Designer insisted these are "totally different moods") */
   --color-midnight-green: #014e56;
-  --color-light-coral: #f67e7e;
+  --color-light-coral: #f67e7e; /* Official shade of "Why is prod down?" */
   --color-white: #ffffff;
 
-  /* Secondary Colors */
+  /* Secondary Colors (50 Shades of Dark Green) */
   --color-rapture-blue: #79c8c7;
   --color-police-blue: #2c6269;
   --color-deep-jungle-green: #004047;
   --color-sacramento-state-green: #012f34;
-  --color-dark-green: #002529;
+  --color-dark-green: #002529; /* The void that stares back at 3 AM */
+  --color-backdrop: rgba(0, 0, 0, 0.5);
 
-  /* Typography */
+  /* Typography (Because Times New Roman screams "1998 school project") */
   --font-primary: 'Livvic', sans-serif;
   --font-family-base: var(--font-primary);
   --fw-medium: 500;
   --fw-semibold: 600;
   --fw-bold: 700;
 
-  --fs-h1-lg: 6.25rem;     /* 100px */
+  --fs-h1-lg: 6.25rem;     /* 100px — For yelling politely at desktop users */
   --lh-h1-lg: 6.25rem;     /* 100px */
 
   --fs-h1-sm: 4rem;        /* 64px */
@@ -47,13 +53,13 @@
   --fs-caption: 0.8125rem; /* 13px */
   --lh-caption: 1.125rem;  /* 18px */
 
-  --fs-error: 0.625rem;    /* 10px */
+  --fs-error: 0.625rem;    /* 10px — Small enough that users blame their glasses */
   --lh-error: 0.8125rem;   /* 13px */
 
-  /* Spacing Scale */
+  /* Spacing Scale (Scientific measurements pulled straight from thin air) */
   --space-1: 0.5rem;       /* 8px */
   --space-2: 1rem;         /* 16px */
-  --space-3: 1.5rem;       /* 24px */
+  --space-3: 1.5rem;      /* 24px */
   --space-4: 2rem;         /* 32px */
   --space-5: 2.5rem;       /* 40px */
   --space-6: 3rem;         /* 48px */
@@ -67,17 +73,21 @@
   --container-max-width: 1110px;
   --container-tablet-width: 573px;
   --container-mobile-width: 327px;
+  --mobile-drawer-width: 255px;
 
-  /* Borders, Radii, Transitions & Layers */
+  /* Borders, Radii, Transitions & Z-Index Arms Race */
   --border-width-thin: 1px;
   --border-width-thick: 2px;
-  --radius-full: 9999px;
+  --radius-full: 9999px; /* Aggressive rounding */
   --radius-round: 50%;
   --transition-base: 0.2s ease;
+  --transition-drawer: 0.3s ease;
   --z-pattern: 1;
   --z-content: 2;
+  --z-backdrop: 90;
+  --z-drawer: 100; /* Anything higher than 9999 is a cry for help */
 
-  /* CamelCase Token Aliases (for style.css compatibility) */
+  /* CamelCase Token Aliases (Witness protection program for kebab-case vars) */
   --colorMidnightGreen: var(--color-midnight-green);
   --colorLightCoral: var(--color-light-coral);
   --colorWhite: var(--color-white);
@@ -107,11 +117,11 @@
   --containerMaxWidth: var(--container-max-width);
 }
 
-/* CSS Reset / Normalize */
+/* CSS Reset / Peace Treaty Between Browser Vendors */
 *,
 *::before,
 *::after {
-  box-sizing: border-box;
+  box-sizing: border-box; /* Because content-box was invented by a supervillain */
   margin: 0;
   padding: 0;
 }
@@ -137,13 +147,13 @@ body {
   line-height: var(--lh-body-1);
   background-color: var(--color-dark-green);
   color: var(--color-white);
-  overflow-x: hidden;
+  overflow-x: hidden; /* Sweeping horizontal scrollbars under the rug since 2015 */
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
 main {
-  flex: 1;
+  flex: 1; /* Pushing the footer down like my Monday responsibilities */
 }
 
 img,
@@ -151,7 +161,7 @@ picture,
 video,
 canvas,
 svg {
-  display: block;
+  display: block; /* Begone, mysterious 4px inline image gap */
   max-width: 100%;
   height: auto;
 }
@@ -160,7 +170,7 @@ input,
 button,
 textarea,
 select {
-  font: inherit;
+  font: inherit; /* Forcing form controls to actually use the page font */
   color: inherit;
 }
 
@@ -172,7 +182,7 @@ button,
 }
 
 textarea {
-  resize: vertical;
+  resize: vertical; /* No, you may not drag the textarea into another dimension */
 }
 
 a {
@@ -217,7 +227,7 @@ p {
 }
 
 [hidden] {
-  display: none !important;
+  display: none !important; /* The one legal use of !important */
 }
 
 .visuallyHidden {
@@ -232,6 +242,7 @@ p {
   border: 0;
 }
 
+/* Respecting users who don't want our CSS animations giving them motion sickness */
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
