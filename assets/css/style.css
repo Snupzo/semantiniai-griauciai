@@ -371,7 +371,7 @@
   height: 62px;
   border-radius: 50%;
   object-fit: cover;
-  border: 2px solid #c4fffe;
+  border: 0px solid #c4fffe;
 }
 
 .testimonialsPatternTop {
