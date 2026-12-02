@@ -67,10 +67,10 @@
 
           <form class="contactForm" action="#" method="post" novalidate>
             <div class="formGroup">
-              <label for="contactName" class="visuallyHidden">Name</label>
+              <label for="ContactName" class="visuallyHidden">Name</label>
               <input
                 type="text"
-                id="contactName"
+                id="ContactName"
                 name="name"
                 placeholder="Name"
                 required
@@ -79,12 +79,12 @@
             </div>
 
             <div class="formGroup">
-              <label for="contactEmail" class="visuallyHidden"
+              <label for="ContactEmail" class="visuallyHidden"
                 >Email Address</label
               >
               <input
                 type="email"
-                id="contactEmail"
+                id="ContactEmail"
                 name="email"
                 placeholder="Email Address"
                 required
@@ -93,12 +93,12 @@
             </div>
 
             <div class="formGroup">
-              <label for="contactCompany" class="visuallyHidden"
+              <label for="ContactCompany" class="visuallyHidden"
                 >Company Name</label
               >
               <input
                 type="text"
-                id="contactCompany"
+                id="ContactCompany"
                 name="company"
                 placeholder="Company Name"
                 required
@@ -107,10 +107,10 @@
             </div>
 
             <div class="formGroup">
-              <label for="contactTitle" class="visuallyHidden">Title</label>
+              <label for="ContactTitle" class="visuallyHidden">Title</label>
               <input
                 type="text"
-                id="contactTitle"
+                id="ContactTitle"
                 name="title"
                 placeholder="Title"
                 required
@@ -119,9 +119,9 @@
             </div>
 
             <div class="formGroup">
-              <label for="contactMessage" class="visuallyHidden">Message</label>
+              <label for="ContactMessage" class="visuallyHidden">Message</label>
               <textarea
-                id="contactMessage"
+                id="ContactMessage"
                 name="message"
                 rows="3"
                 placeholder="Message"
@@ -203,48 +203,6 @@
       </div>
     </footer>
 
-    <script>
-      const contactForm = document.querySelector(".contactForm");
-      if (contactForm) {
-        contactForm.addEventListener("submit", (event) => {
-          event.preventDefault();
-          let isValid = true;
-
-          contactForm.querySelectorAll(".formGroup").forEach((group) => {
-            const field = group.querySelector("input, textarea");
-            const error = group.querySelector(".formError");
-            const value = field.value.trim();
-
-            if (!value) {
-              group.classList.add("hasError");
-              error.textContent = "This field is required";
-              isValid = false;
-            } else if (
-              field.type === "email" &&
-              !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)
-            ) {
-              group.classList.add("hasError");
-              error.textContent = "Please use a valid email address";
-              isValid = false;
-            } else {
-              group.classList.remove("hasError");
-              error.textContent = "";
-            }
-          });
-
-          if (isValid) {
-            contactForm.reset();
-          }
-        });
-
-        contactForm.querySelectorAll("input, textarea").forEach((field) => {
-          field.addEventListener("input", () => {
-            const group = field.closest(".formGroup");
-            group.classList.remove("hasError");
-            group.querySelector(".formError").textContent = "";
-          });
-        });
-      }
-    </script>
+    <script src="../assets/scripts/contact.js"></script>
   </body>
 </html>

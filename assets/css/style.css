@@ -1336,3 +1336,41 @@
   z-index: 1;
 }
 
+.formActions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.btnExportCsv {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 48px;
+  padding: 0 28px;
+  background-color: transparent;
+  border: var(--border-width-thick) solid var(--color-rapture-blue);
+  border-radius: var(--radius-full);
+  font-size: var(--fs-body-1);
+  font-weight: var(--fw-semibold);
+  line-height: 1;
+  color: var(--color-rapture-blue);
+  cursor: pointer;
+  transition:
+    background-color var(--transition-base),
+    color var(--transition-base);
+}
+
+.btnExportCsv:hover,
+.btnExportCsv:focus-visible {
+  background-color: var(--color-rapture-blue);
+  color: var(--color-sacramento-state-green);
+}
+
+.formStatus {
+  font-size: var(--fs-body-2);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-body-2);
+  color: var(--color-rapture-blue);
+}
