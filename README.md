@@ -23,3 +23,7 @@ Website project based on a Figma design. To learn how to work in a team and use 
 
 - Desktop version made using Figma design.
 - Links working.
+
+## Live web
+
+[Semantiniai Griaučiai](https://semantiniai-griauciai.atlassian.net/)

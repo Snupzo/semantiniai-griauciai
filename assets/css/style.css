@@ -372,7 +372,7 @@
   height: 62px;
   border-radius: var(--radius-round, 50%);
   object-fit: cover;
-  border: var(--border-width-thick, 2px) solid #c4fffe;
+  border: 0px solid #c4fffe;
 }
 
 .testimonialsPatternTop {
@@ -1559,7 +1559,7 @@
    TEAM EASTER EGGS (Pure CSS — Zero HTML Edits, Zero JS, Maximum Chaos)
    ========================================================================== */
 
-@keyframes scarySplashHold {
+/* @keyframes scarySplashHold {
   0%,
   92% {
     opacity: 1;
@@ -1571,14 +1571,14 @@
     visibility: hidden;
     transform: scale(1.06);
   }
-}
+} */
 
 /* 1. Mandatory HR Jumpscare: 5-second Base64 surprise when clicking any link */
-body::after {
+/* body::after {
   content: "";
   position: fixed;
   inset: 0;
-  z-index: 99999; /* Over 9000, obviously */
+  z-index: 99999;
   pointer-events: none;
   opacity: 0;
   visibility: hidden;
@@ -1591,9 +1591,9 @@ body::after {
     opacity 0.35s ease 4.65s,
     transform 0.35s ease 4.65s,
     visibility 0s linear 5s;
-}
+} */
 
-body:has(a:active)::after,
+/* body:has(a:active)::after,
 body:has(a:focus)::after {
   opacity: 1;
   visibility: visible;
@@ -1603,20 +1603,20 @@ body:has(a:focus)::after {
     opacity 0.05s ease 0s,
     transform 0.2s ease 0s,
     visibility 0s linear 0s !important;
-}
+} */
 
 /* 2. Do a Barrel Roll: If the PM stares at the logo for 2.5s, reward them with vertigo */
-.logo {
+/* .logo {
   transition: transform 0.6s ease 2.5s;
-}
+} */
 
-.logo:hover {
+/* .logo:hover {
   transform: rotate(360deg);
-}
+} */
 
 /* 3. Honest Release Notes hidden in the footer copyright */
-.footerCopyright:hover::after {
+/* .footerCopyright:hover::after {
   content: " — 0 bugs found (we closed our eyes and pushed to main)";
   color: var(--color-light-coral);
   font-style: italic;
-}
+} */
