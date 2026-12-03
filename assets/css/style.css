@@ -17,7 +17,7 @@
 
 .heroAbout,
 .heroContact {
-  padding-bottom: 90px;
+  padding-bottom: 105px;
 }
 
 .navbar {
@@ -1329,9 +1329,9 @@
 .patternContactRight {
   position: absolute;
   bottom: 0;
-  right: -15px;
+  right: -10px;
   width: 112px;
-  height: 200px;
+  height: 220px;
   pointer-events: none;
   z-index: 1;
 }
