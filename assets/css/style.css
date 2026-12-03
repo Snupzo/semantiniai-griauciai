@@ -17,7 +17,7 @@
 
 .heroAbout,
 .heroContact {
-  padding-bottom: 120px;
+  padding-bottom: 90px;
 }
 
 .navbar {
@@ -1281,8 +1281,8 @@
 
 .formError {
   display: block;
-  min-height: 14px;
-  margin-top: 8px;
+  min-height: 0px;
+  margin-top: 4px;
   padding-left: 14px;
   font-size: 10px;
   font-style: italic;
@@ -1329,7 +1329,7 @@
 .patternContactRight {
   position: absolute;
   bottom: 0;
-  right: 0;
+  right: -15px;
   width: 112px;
   height: 200px;
   pointer-events: none;
