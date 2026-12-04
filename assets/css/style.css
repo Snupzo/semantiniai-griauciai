@@ -17,7 +17,7 @@
 
 .heroAbout,
 .heroContact {
-  padding-bottom: 120px;
+  padding-bottom: 93px;
 }
 
 .navbar {
@@ -638,7 +638,7 @@
 .contactTitle {
   font-size: var(--fs-h1-sm);
   line-height: var(--lh-h1-lg);
-  margin-bottom: 16px;
+  margin-bottom: 17px;
 }
 
 .contactSubtitle {
@@ -675,7 +675,7 @@
 .contactForm {
   display: flex;
   flex-direction: column;
-  gap: 24px;
+  gap: 17px;
 }
 
 .visuallyHidden {
@@ -1281,8 +1281,8 @@
 
 .formError {
   display: block;
-  min-height: 14px;
-  margin-top: 8px;
+  min-height: 0px;
+  margin-top: 4px;
   padding-left: 14px;
   font-size: 10px;
   font-style: italic;
@@ -1329,9 +1329,9 @@
 .patternContactRight {
   position: absolute;
   bottom: 0;
-  right: 0;
+  right: -10px;
   width: 112px;
-  height: 200px;
+  height: 220px;
   pointer-events: none;
   z-index: 1;
 }
