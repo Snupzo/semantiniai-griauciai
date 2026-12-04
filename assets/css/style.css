@@ -17,7 +17,7 @@
 
 .heroAbout,
 .heroContact {
-  padding-bottom: 105px;
+  padding-bottom: 85px;
 }
 
 .navbar {
@@ -675,7 +675,7 @@
 .contactForm {
   display: flex;
   flex-direction: column;
-  gap: 24px;
+  gap: 15px;
 }
 
 .visuallyHidden {
