@@ -17,7 +17,7 @@
 
 .heroAbout,
 .heroContact {
-  padding-bottom: 85px;
+  padding-bottom: 93px;
 }
 
 .navbar {
@@ -638,7 +638,7 @@
 .contactTitle {
   font-size: var(--fs-h1-sm);
   line-height: var(--lh-h1-lg);
-  margin-bottom: 16px;
+  margin-bottom: 17px;
 }
 
 .contactSubtitle {
@@ -675,7 +675,7 @@
 .contactForm {
   display: flex;
   flex-direction: column;
-  gap: 15px;
+  gap: 17px;
 }
 
 .visuallyHidden {
