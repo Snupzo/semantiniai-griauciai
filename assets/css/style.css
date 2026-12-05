@@ -110,7 +110,8 @@
   justify-content: center;
   height: 48px;
   padding: 0 32px;
-  border: var(--border-width-thick, 2px) solid var(--color-sacramento-state-green);
+  border: var(--border-width-thick, 2px) solid
+    var(--color-sacramento-state-green);
   border-radius: var(--radius-full, 9999px);
   font-size: var(--fs-body-1);
   font-weight: var(--fw-semibold);
@@ -764,7 +765,9 @@
   content: "This field is required";
 }
 
-.formGroup input[type="email"]:not(:placeholder-shown):invalid + .formError::after {
+.formGroup
+  input[type="email"]:not(:placeholder-shown):invalid
+  + .formError::after {
   content: "Please use a valid email address";
 }
 
@@ -1158,10 +1161,10 @@
     row-gap: 64px;
     text-align: center;
   }
-  .cta{
+  .cta {
     max-height: 200px;
   }
-  .ctaContent{
+  .ctaContent {
     transform: translateY(-6px);
   }
   .contactSubtitle {
@@ -1491,7 +1494,7 @@
     max-width: var(--container-mobile-width, 327px);
     row-gap: 56px;
   }
-  .cta{
+  .cta {
     min-height: 302px;
   }
 
@@ -1630,7 +1633,7 @@ body:has(a:focus)::after {
 } */
 
 /* Bugfixes by Snupzo */
-figure{
+figure {
   display: flex;
   justify-content: space-around;
 }
@@ -1640,27 +1643,35 @@ figure img {
   align-self: center;
 }
 
-.tabletClients, .mobileClients{
+.tabletClients,
+.mobileClients {
   display: none;
 }
 /* Tablet media queries */
 @media (max-width: 900px) {
-  .desktopClients{
+  .desktopClients {
     display: none;
   }
-  .tabletClients{
+  .tabletClients {
     display: block;
   }
-  .testimonialsTitle span{
-    display:block;
+  .testimonialsTitle span {
+    display: block;
+  }
+  .contactInfo {
+    justify-items: center;
+  }
+  .contactTitle {
+    transform: translateY(-6px);
   }
 }
+
 /* Mobile media queries */
 @media (max-width: 600px) {
-  .tabletClients{
+  .tabletClients {
     display: none;
   }
-  .mobileClients{
+  .mobileClients {
     display: block;
   }
 }
