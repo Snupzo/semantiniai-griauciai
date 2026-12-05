@@ -1491,6 +1491,9 @@
     max-width: var(--container-mobile-width, 327px);
     row-gap: 56px;
   }
+  .cta{
+    min-height: 302px;
+  }
 
   .contactSubtitle {
     margin-bottom: 40px;
