@@ -1620,3 +1620,34 @@ body:has(a:focus)::after {
   color: var(--color-light-coral);
   font-style: italic;
 } */
+
+/* Bugfixes by Snupzo */
+figure{
+  display: flex;
+  justify-content: space-around;
+}
+
+figure img {
+  filter: brightness(0) invert(1);
+  align-self: center;
+}
+
+.tabletClients, .mobileClients{
+  display: none;
+}
+@media (max-width: 900px) {
+  .desktopClients{
+    display: none;
+  }
+  .tabletClients{
+    display: block;
+  }
+}
+@media (max-width: 600px) {
+  .tabletClients{
+    display: none;
+  }
+  .mobileClients{
+    display: block;
+  }
+}
