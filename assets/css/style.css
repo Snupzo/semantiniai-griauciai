@@ -1635,6 +1635,7 @@ figure img {
 .tabletClients, .mobileClients{
   display: none;
 }
+/* Tablet media queries */
 @media (max-width: 900px) {
   .desktopClients{
     display: none;
@@ -1642,7 +1643,11 @@ figure img {
   .tabletClients{
     display: block;
   }
+  .testimonialsTitle span{
+    display:block;
+  }
 }
+/* Mobile media queries */
 @media (max-width: 600px) {
   .tabletClients{
     display: none;
