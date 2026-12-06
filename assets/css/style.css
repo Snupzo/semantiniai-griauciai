@@ -1675,6 +1675,18 @@ figure img {
   .mobileClients {
     display: block;
   }
+  .footerBrand .logo img{
+    width: 96px;
+  }
+  .footerSocials{
+    align-self: center;
+  }
+  .footerCopyright{
+    transform: translateY(-10px);
+  }
+  footer{
+    max-height: 432px;
+  }
 }
 
 .formError:empty{
@@ -1687,3 +1699,4 @@ figure img {
   min-height: 3.3lh;
   overflow-y: hidden;
 }
+
