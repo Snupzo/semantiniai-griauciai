@@ -1664,6 +1664,7 @@ figure img {
   .contactTitle {
     transform: translateY(-6px);
   }
+  
 }
 
 /* Mobile media queries */
@@ -1674,4 +1675,15 @@ figure img {
   .mobileClients {
     display: block;
   }
+}
+
+.formError:empty{
+  display: none;
+}
+
+#ContactMessage {
+  resize: none;
+  field-sizing: content;
+  min-height: 3.3lh;
+  overflow-y: hidden;
 }
