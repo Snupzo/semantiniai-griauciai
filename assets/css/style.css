@@ -1687,6 +1687,9 @@ figure img {
   footer{
     max-height: 432px;
   }
+    .testimonialsTitle span {
+    display: inline;
+  }
 }
 
 .formError:empty{
