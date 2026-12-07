@@ -1743,6 +1743,9 @@ figure img {
   footer{
     max-height: 432px;
   }
+  footer .footerBrand .logo{
+    margin-bottom: -48px;
+  }
     .testimonialsTitle span {
     display: inline;
   }
