@@ -1113,8 +1113,14 @@
     bottom: -22px;
   }
 
-  .footer {
+    
+       .footer {
     padding: 56px 0;
+  }
+
+  .footer .container {
+    padding-left: 40px;
+    padding-right: 40px;
   }
 
   .footerGrid {
@@ -1127,8 +1133,46 @@
     row-gap: 32px;
   }
 
+  
+  .footerNavCol,
+  .footerBrand {
+    margin-top: 0;
+    gap: 0;
+    align-items: flex-start;
+  }
+
+  
+  .footerLogo,
+  .footerBrand .logo {
+    display: inline-block;
+    margin-top: 0;
+  }
+
+  .footerLogo .logoImg,
+  .footerBrand .logo img {
+    width: 96px;
+    height: auto;
+  }
+
+  
+  .footerLinks,
+  .footerBrand .navLinks {
+    display: flex;
+    align-items: center;
+    margin-top: 49px;
+    gap: 24px;
+  }
+
+  .footerLinks a,
+  .footerBrand .navLinks a {
+    font-size: 15px;
+    line-height: 25px;
+  }
+
   .footerAddress {
     text-align: right;
+    font-size: 15px;
+    line-height: 25px;
   }
 
   .footerContent .footerAddress {
@@ -1142,6 +1186,16 @@
     flex-direction: row;
     align-items: center;
     justify-content: space-between;
+  }
+
+  
+  .footerSocials {
+    margin-top: 4px;
+  }
+
+  .footerSocials svg {
+    width: 28px;
+    height: 28px;
   }
 }
 
