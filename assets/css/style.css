@@ -1664,7 +1664,10 @@ figure img {
   .contactTitle {
     transform: translateY(-6px);
   }
-  
+  .contactGrid .contactInfo .contactTopics{
+    justify-self: left;
+    margin-left: 1rem;
+  }
 }
 
 /* Mobile media queries */
@@ -1689,6 +1692,12 @@ figure img {
   }
     .testimonialsTitle span {
     display: inline;
+  }
+    .contactGrid .contactInfo .contactTopics{
+    margin-inline: auto;
+    justify-self: center;
+    max-width: 375px;
+    width: 327px;
   }
 }
 
