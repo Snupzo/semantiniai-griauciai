@@ -26,4 +26,4 @@ Website project based on a Figma design. To learn how to work in a team and use 
 
 ## Live web
 
-[Semantiniai Griaučiai](https://semantiniai-griauciai.atlassian.net/)
+[Semantiniai Griaučiai](https://semantiniai-griauciai.martynas-buinevicius.workers.dev/)
