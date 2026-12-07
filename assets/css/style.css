@@ -1746,6 +1746,10 @@ figure img {
   footer .footerBrand .logo{
     margin-bottom: -48px;
   }
+  .footerCopyright{
+    max-width: 375px;
+    width: 375px;
+  }
     .testimonialsTitle span {
     display: inline;
   }
